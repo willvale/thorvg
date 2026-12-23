@@ -24,6 +24,8 @@
 #define _TVG_COMMON_H_
 
 #ifdef _WIN32
+    #define WIN32_LEAN_AND_MEAN
+    #define NOMINMAX
     #if defined(WINAPI_ENTRY)
         #if (WINAPI_FAMILY == WINAPI_FAMILY_DESKTOP_APP)
             #include <windows.h>
